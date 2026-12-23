@@ -10,7 +10,7 @@
       "qty": 1,
       "face": 426,
       "fmv": null,
-      "category": "ATTEND",
+      "category": "KEEP",
       "status": "held",
       "platform": null,
       "ask": null,
@@ -22,7 +22,8 @@
       "targetPlatform": null,
       "targetSellDate": null,
       "clientReserved": 0,
-      "notes": "Split position — keeping seat 1. Date TBA."
+      "notes": "Split position — keeping seat 1. Date TBA.",
+      "askSetAt": null
     },
     {
       "id": 26,
