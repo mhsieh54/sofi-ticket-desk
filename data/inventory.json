@@ -1,31 +1,6 @@
 {
   "positions": [
     {
-      "id": 24,
-      "event": "Rams vs Cowboys",
-      "date": "2026-12-20",
-      "section": "C135",
-      "row": "6",
-      "seats": "1-2",
-      "qty": 2,
-      "face": 707,
-      "fmv": null,
-      "category": "SELL",
-      "status": "listed",
-      "platform": "TickPick",
-      "ask": 920,
-      "sold": false,
-      "soldDate": null,
-      "soldPayout": null,
-      "purchaseDate": "2026-05-11",
-      "targetAsk": 1000,
-      "targetPlatform": "StubHub",
-      "targetSellDate": "2026-11-20",
-      "clientReserved": 0,
-      "notes": "Highest floor of season ($233) — could clear $1,100+ in run-up. Target ROI 20% — accepted below the 30% floor rule as a confirmed capital-preservation sell.",
-      "askSetAt": "2026-11-03"
-    },
-    {
       "id": 25,
       "event": "Rams vs Seahawks (KEEP)",
       "date": "2026-12-27",
