@@ -35,7 +35,7 @@
       "qty": 1,
       "face": 426,
       "fmv": null,
-      "category": "SELL",
+      "category": "KEEP",
       "status": "held",
       "platform": null,
       "ask": null,
@@ -47,7 +47,8 @@
       "targetPlatform": "StubHub",
       "targetSellDate": "2026-12-15",
       "clientReserved": 0,
-      "notes": "Split position, seat 2 for resale. Singles harder to move. Target ROI ~20% — accepted below the 30% floor rule as a confirmed capital-preservation sell."
+      "notes": "Split position, seat 2 for resale. Singles harder to move. Target ROI ~20% — accepted below the 30% floor rule as a confirmed capital-preservation sell.",
+      "askSetAt": null
     },
     {
       "id": 35,
